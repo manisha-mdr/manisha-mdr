@@ -1,0 +1,215 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 270" width="900" height="270" role="img" aria-label="Animated night-time bookshelf of skills beside a glowing open book with flipping pages and floating code symbols" xmlns:c2pa="http://c2pa.org/manifest">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0F0C29"/>
+      <stop offset=".55" stop-color="#1E1B4B"/>
+      <stop offset="1" stop-color="#312E81"/>
+    </linearGradient>
+    <radialGradient id="glow" cx=".5" cy=".5" r=".5">
+      <stop offset="0" stop-color="#C4B5FD" stop-opacity=".55"/>
+      <stop offset="1" stop-color="#C4B5FD" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="cone" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FDE68A" stop-opacity=".55"/>
+      <stop offset="1" stop-color="#FDE68A" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="pageR" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#DDD6FE"/>
+      <stop offset=".25" stop-color="#F5F3FF"/>
+      <stop offset="1" stop-color="#FFFFFF"/>
+    </linearGradient>
+    <linearGradient id="pageL" x1="1" y1="0" x2="0" y2="0">
+      <stop offset="0" stop-color="#D8D0FB"/>
+      <stop offset=".25" stop-color="#EDE9FE"/>
+      <stop offset="1" stop-color="#FAF8FF"/>
+    </linearGradient>
+    <linearGradient id="flipPage" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#C4B5FD"/>
+      <stop offset=".3" stop-color="#EDE9FE"/>
+      <stop offset="1" stop-color="#FFFFFF"/>
+    </linearGradient>
+    <linearGradient id="gloss" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#ffffff" stop-opacity=".0"/>
+      <stop offset=".25" stop-color="#ffffff" stop-opacity=".28"/>
+      <stop offset=".45" stop-color="#ffffff" stop-opacity="0"/>
+      <stop offset="1" stop-color="#000000" stop-opacity=".25"/>
+    </linearGradient>
+    <linearGradient id="wood" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#A78BFA"/>
+      <stop offset="1" stop-color="#6D28D9"/>
+    </linearGradient>
+    <filter id="soft" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="2"/>
+    </filter>
+    <clipPath id="typeClip">
+      <rect class="typer" x="150" y="225" width="600" height="40"/>
+    </clipPath>
+    <!-- one reusable book spine: gloss + gold bands -->
+    <g id="bands">
+      <rect x="0" y="12" width="100%" height="3" fill="#FCD34D" opacity=".9"/>
+      <rect x="0" y="18" width="100%" height="1.5" fill="#FCD34D" opacity=".7"/>
+    </g>
+  </defs>
+
+  <style>
+    .star { animation: twinkle 3.2s ease-in-out infinite; }
+    .d1 { animation-delay: .4s; } .d2 { animation-delay: 1.1s; } .d3 { animation-delay: 1.8s; }
+    .d4 { animation-delay: 2.4s; } .d5 { animation-delay: 2.9s; }
+    @keyframes twinkle { 0%, 100% { opacity: .15; } 50% { opacity: 1; } }
+
+    .book { animation: lift 7.2s cubic-bezier(.45,.05,.35,1) infinite; }
+    .b1 { animation-delay: 0s; }   .b2 { animation-delay: .9s; }
+    .b3 { animation-delay: 1.8s; } .b4 { animation-delay: 2.7s; }
+    .b5 { animation-delay: 3.6s; } .b6 { animation-delay: 4.5s; }
+    .b7 { animation-delay: 5.4s; } .b8 { animation-delay: 6.3s; }
+    @keyframes lift {
+      0%, 13%, 100% { transform: translateY(0); }
+      5%, 8% { transform: translateY(-18px); }
+    }
+    .spine { font: 800 12.5px 'Segoe UI', Helvetica, Arial, sans-serif; fill: #fff; letter-spacing: 1.5px; }
+
+    .leaf { transform-origin: 446px 200px; animation: sway 4s ease-in-out infinite; }
+    @keyframes sway { 0%, 100% { transform: rotate(-4deg); } 50% { transform: rotate(4deg); } }
+
+    .lamp { animation: pulse 3s ease-in-out infinite; }
+    @keyframes pulse { 0%, 100% { opacity: .75; } 50% { opacity: 1; } }
+
+    .halo { animation: breathe 4s ease-in-out infinite; transform-origin: 680px 140px; }
+    @keyframes breathe { 0%, 100% { transform: scale(.92); opacity: .7; } 50% { transform: scale(1.06); opacity: 1; } }
+
+    .page { transform-origin: 680px 0; animation: flip 4.8s cubic-bezier(.6,.05,.4,1) infinite; }
+    .p2 { animation-delay: 1.6s; } .p3 { animation-delay: 3.2s; }
+    @keyframes flip {
+      0% { transform: scaleX(1); opacity: 0; }
+      8% { transform: scaleX(1); opacity: 1; }
+      46% { transform: scaleX(-1); opacity: 1; }
+      52%, 100% { transform: scaleX(-1); opacity: 0; }
+    }
+
+    .float { transform-box: fill-box; transform-origin: center; font: 700 16px 'Fira Code', Consolas, monospace; animation: rise 6s ease-out infinite; opacity: 0; }
+    .f1 { fill: #F9A8D4; animation-delay: 0s; }  .f2 { fill: #93C5FD; animation-delay: 1.2s; }
+    .f3 { fill: #6EE7B7; animation-delay: 2.4s; } .f4 { fill: #FDE68A; animation-delay: 3.6s; }
+    .f5 { fill: #C4B5FD; animation-delay: 4.8s; }
+    @keyframes rise {
+      0% { transform: translateY(0) scale(.6); opacity: 0; }
+      15% { opacity: 1; }
+      70% { opacity: .9; }
+      100% { transform: translateY(-78px) scale(1.15); opacity: 0; }
+    }
+
+    .typer { transform-origin: 150px 0; animation: type 9s steps(44) infinite; }
+    @keyframes type {
+      0% { transform: scaleX(0); }
+      55%, 88% { transform: scaleX(1); }
+      100% { transform: scaleX(0); }
+    }
+    .caption { font: 600 15px 'Fira Code', Consolas, monospace; fill: #E9D5FF; letter-spacing: .5px; }
+    .accent { fill: #F9A8D4; }
+  </style>
+
+  <!-- ===== Background ===== -->
+  <rect width="900" height="270" rx="18" fill="url(#sky)"/>
+  <g fill="#fff">
+    <circle class="star" cx="60" cy="28" r="1.4"/>
+    <circle class="star d1" cx="150" cy="18" r="1"/>
+    <circle class="star d2" cx="250" cy="34" r="1.6"/>
+    <circle class="star d3" cx="340" cy="16" r="1.1"/>
+    <circle class="star d4" cx="430" cy="40" r="1.3"/>
+    <circle class="star d5" cx="520" cy="20" r="1"/>
+    <circle class="star d2" cx="860" cy="30" r="1.5"/>
+    <circle class="star d1" cx="820" cy="80" r="1"/>
+    <circle class="star d3" cx="545" cy="70" r="1.2"/>
+    <circle class="star d4" cx="870" cy="150" r="1.2"/>
+    <circle class="star d5" cx="30" cy="110" r="1"/>
+  </g>
+  <!-- crescent moon -->
+  <g transform="translate(470 30)">
+    <circle r="11" fill="#FDE68A" opacity=".95"/>
+    <circle cx="5" cy="-3" r="10" fill="#1A1744"/>
+  </g>
+
+  <!-- ===== Bookshelf of skills ===== -->
+  <g>
+    <g class="book b1"><svg x="40" y="62" width="44" height="138"><rect width="44" height="138" rx="4" fill="#EAB308"/><use href="#bands"/><rect y="118" width="44" height="3" fill="#FCD34D"/><rect width="44" height="138" rx="4" fill="url(#gloss)"/></svg><text class="spine" style="fill:#1F1A0A" transform="translate(66 168) rotate(-90)">JAVASCRIPT</text></g>
+    <g class="book b2"><svg x="90" y="78" width="42" height="122"><rect width="42" height="122" rx="4" fill="#0284C7"/><use href="#bands"/><rect y="102" width="42" height="3" fill="#FCD34D"/><rect width="42" height="122" rx="4" fill="url(#gloss)"/></svg><text class="spine" transform="translate(116 166) rotate(-90)">REACT</text></g>
+    <g class="book b3"><svg x="138" y="54" width="46" height="146"><rect width="46" height="146" rx="4" fill="#1D4ED8"/><use href="#bands"/><rect y="126" width="46" height="3" fill="#FCD34D"/><rect width="46" height="146" rx="4" fill="url(#gloss)"/></svg><text class="spine" transform="translate(166 168) rotate(-90)">PYTHON</text></g>
+    <g class="book b4"><svg x="190" y="70" width="42" height="130"><rect width="42" height="130" rx="4" fill="#047857"/><use href="#bands"/><rect y="110" width="42" height="3" fill="#FCD34D"/><rect width="42" height="130" rx="4" fill="url(#gloss)"/></svg><text class="spine" transform="translate(216 168) rotate(-90)">DJANGO</text></g>
+    <g class="book b5"><svg x="238" y="84" width="40" height="116"><rect width="40" height="116" rx="4" fill="#EA580C"/><use href="#bands"/><rect y="96" width="40" height="3" fill="#FCD34D"/><rect width="40" height="116" rx="4" fill="url(#gloss)"/></svg><text class="spine" transform="translate(263 166) rotate(-90)">HTML5</text></g>
+    <g class="book b6"><svg x="284" y="76" width="40" height="124"><rect width="40" height="124" rx="4" fill="#2563EB"/><use href="#bands"/><rect y="104" width="40" height="3" fill="#FCD34D"/><rect width="40" height="124" rx="4" fill="url(#gloss)"/></svg><text class="spine" transform="translate(309 160) rotate(-90)">CSS3</text></g>
+    <g class="book b7"><svg x="330" y="60" width="44" height="140"><rect width="44" height="140" rx="4" fill="#0D9488"/><use href="#bands"/><rect y="120" width="44" height="3" fill="#FCD34D"/><rect width="44" height="140" rx="4" fill="url(#gloss)"/></svg><text class="spine" transform="translate(357 170) rotate(-90)">TAILWIND</text></g>
+    <g class="book b8"><svg x="380" y="68" width="44" height="132"><rect width="44" height="132" rx="4" fill="#9333EA"/><use href="#bands"/><rect y="112" width="44" height="3" fill="#FCD34D"/><rect width="44" height="132" rx="4" fill="url(#gloss)"/></svg><text class="spine" transform="translate(407 166) rotate(-90)">FIGMA</text></g>
+
+    <!-- little plant -->
+    <g class="leaf" fill="#34D399">
+      <path d="M446 176 C436 160 432 146 438 134 C446 146 448 160 446 176 Z"/>
+      <path d="M446 176 C452 158 462 150 472 148 C468 162 458 172 446 176 Z" fill="#10B981"/>
+      <path d="M446 176 C440 166 428 162 420 164 C426 174 436 178 446 176 Z" fill="#6EE7B7"/>
+    </g>
+    <path d="M432 176 L460 176 L456 200 L436 200 Z" fill="#F472B6"/>
+    <rect x="430" y="173" width="32" height="6" rx="2" fill="#EC4899"/>
+
+    <!-- shelf -->
+    <rect x="28" y="200" width="448" height="11" rx="3" fill="url(#wood)"/>
+    <rect x="28" y="211" width="448" height="4" rx="2" fill="#3B0764" opacity=".8"/>
+  </g>
+
+  <!-- ===== Hanging lamp ===== -->
+  <line x1="680" y1="0" x2="680" y2="26" stroke="#A5B4FC" stroke-width="2"/>
+  <path class="lamp" d="M664 40 L696 40 L760 196 L600 196 Z" fill="url(#cone)"/>
+  <path d="M662 42 Q680 20 698 42 Z" fill="#818CF8"/>
+  <ellipse cx="680" cy="42" rx="18" ry="3" fill="#FDE68A"/>
+
+  <!-- ===== Open book ===== -->
+  <ellipse class="halo" cx="680" cy="140" rx="170" ry="80" fill="url(#glow)"/>
+  <ellipse cx="680" cy="206" rx="150" ry="8" fill="#000" opacity=".35" filter="url(#soft)"/>
+  <!-- cover -->
+  <path d="M532 78 L680 92 L828 78 L828 196 L680 210 L532 196 Z" fill="#4338CA"/>
+  <path d="M532 196 L680 210 L828 196 L828 200 L680 214 L532 200 Z" fill="#312E81"/>
+  <!-- page stack edges -->
+  <path d="M540 82 Q610 78 680 94 L680 204 Q610 188 540 192 Z" fill="#C4B5FD"/>
+  <path d="M820 82 Q750 78 680 94 L680 204 Q750 188 820 192 Z" fill="#C4B5FD"/>
+  <!-- left page -->
+  <path d="M543 80 Q612 76 680 92 L680 200 Q612 184 543 188 Z" fill="url(#pageL)"/>
+  <!-- right page -->
+  <path d="M817 80 Q748 76 680 92 L680 200 Q748 184 817 188 Z" fill="url(#pageR)"/>
+  <!-- left page: wireframe sketch (design) -->
+  <g fill="none" stroke="#A78BFA" stroke-width="2" stroke-linecap="round">
+    <rect x="566" y="100" width="88" height="34" rx="4"/>
+    <line x1="574" y1="110" x2="606" y2="110"/>
+    <line x1="574" y1="118" x2="630" y2="118"/>
+    <circle cx="640" cy="122" r="5"/>
+    <line x1="566" y1="148" x2="652" y2="152"/>
+    <line x1="566" y1="160" x2="640" y2="164"/>
+    <line x1="566" y1="172" x2="620" y2="175"/>
+  </g>
+  <!-- flipping pages -->
+  <path class="page p1" d="M680 92 Q748 76 815 80 L815 188 Q748 184 680 200 Z" fill="url(#flipPage)" stroke="#C4B5FD" stroke-width=".8"/>
+  <path class="page p2" d="M680 92 Q748 76 815 80 L815 188 Q748 184 680 200 Z" fill="url(#flipPage)" stroke="#C4B5FD" stroke-width=".8"/>
+  <path class="page p3" d="M680 92 Q748 76 815 80 L815 188 Q748 184 680 200 Z" fill="url(#flipPage)" stroke="#C4B5FD" stroke-width=".8"/>
+  <!-- right page: code lines (dev) -->
+  <g stroke-width="3" stroke-linecap="round">
+    <line x1="700" y1="104" x2="728" y2="101" stroke="#A78BFA"/>
+    <line x1="734" y1="100" x2="790" y2="95"  stroke="#F472B6"/>
+    <line x1="714" y1="118" x2="786" y2="112" stroke="#60A5FA"/>
+    <line x1="714" y1="132" x2="760" y2="128" stroke="#34D399"/>
+    <line x1="728" y1="146" x2="794" y2="140" stroke="#FBBF24"/>
+    <line x1="714" y1="160" x2="770" y2="155" stroke="#60A5FA"/>
+    <line x1="700" y1="174" x2="744" y2="170" stroke="#A78BFA"/>
+  </g>
+  <!-- spine -->
+  <line x1="680" y1="92" x2="680" y2="200" stroke="#6D28D9" stroke-width="2.5"/>
+  <!-- bookmark ribbon -->
+  <path d="M760 84 L760 222 L768 214 L776 222 L776 82 Z" fill="#F43F5E"/>
+
+  <!-- floating symbols -->
+  <text class="float f1" x="600" y="96">&lt;/&gt;</text>
+  <text class="float f2" x="740" y="92">{ }</text>
+  <text class="float f3" x="650" y="90">Aa</text>
+  <text class="float f4" x="790" y="98">✦</text>
+  <text class="float f5" x="560" y="100">( )</text>
+
+  <!-- ===== Typing caption ===== -->
+  <g clip-path="url(#typeClip)">
+    <text class="caption" x="450" y="250" text-anchor="middle">Turning ideas into <tspan class="accent">code</tspan> &amp; <tspan class="accent">design</tspan>, one page at a time ✨</text>
+  </g>
+<metadata><c2pa:manifest>AAAWgmp1bWIAAAAeanVtZGMycGEAEQAQgAAAqgA4m3EDYzJwYQAAABZcanVtYgAAAEdqdW1kYzJtYQARABCAAACqADibcQN1cm46YzJwYTpiNDE4OTU5Yi04ZDdiLTQ3MWItOWEzYi1jNDMyZWIzOTczNDcAAAADl2p1bWIAAAApanVtZGMyYXMAEQAQgAAAqgA4m3EDYzJwYS5hc3NlcnRpb25zAAAAALxqdW1iAAAARGp1bWRjYm9yABEAEIAAAKoAOJtxE2MycGEuaW5ncmVkaWVudC52MwAAAAAYYzJzaI+XT1789Ru9Pn7HiznBmhwAAABwY2JvcqNpZGM6Zm9ybWF0bWltYWdlL3N2Zyt4bWxqaW5zdGFuY2VJRHgseG1wOmlpZDo1MmYwNjQ5MC0yNWQwLTQyOTYtODg2OC03NDAwNWE4MzFhNzlscmVsYXRpb25zaGlwaHBhcmVudE9mAAAB4mp1bWIAAABBanVtZGNib3IAEQAQgAAAqgA4m3ETYzJwYS5hY3Rpb25zLnYyAAAAABhjMnNo4FmSwBWdPCDW7VbXoC/ApwAAAZljYm9yomdhY3Rpb25zgqJmYWN0aW9ua2MycGEub3BlbmVkanBhcmFtZXRlcnOha2luZ3JlZGllbnRzgaJjdXJseC1zZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmluZ3JlZGllbnQudjNkaGFzaFgghUcb+RoYNHYzx6F99AiQvIOzrjp++T7EWsKyuR4IMI2kZmFjdGlvbngdY29tLmFudGhyb3BpYy5jbGF1ZGUucHJvdmlkZWRqcGFyYW1ldGVyc6F4H2NvbS5hbnRocm9waWMub3JpZ2luLWNvbmZpZGVuY2VndW5rbm93bmtkZXNjcmlwdGlvbnhmQ2xhdWRlIHByb3ZpZGVkIHRoaXMgZmlsZSBhdCB0aGUgcmVxdWVzdCBvZiBhIHVzZXIgYW5kIG1heSBoYXZlIGNyZWF0ZWQgb3IgbW9kaWZpZWQgdGhlIGZpbGUgY29udGVudHMubXNvZnR3YXJlQWdlbnShZG5hbWVmQ2xhdWRlcmFsbEFjdGlvbnNJbmNsdWRlZPUAAADIanVtYgAAAEBqdW1kY2JvcgARABCAAACqADibcRNjMnBhLmhhc2guZGF0YQAAAAAYYzJzaLfJJR/FRMJekTWeyCkDC/sAAACAY2JvcqVjYWxnZnNoYTI1NmNwYWRMAAAAAAAAAAAAAAAAZGhhc2hYICJYWiRl8jO8Hof3hGEeZD8st3bqjTXTUTH5wFd+J4/5ZG5hbWVuanVtYmYgbWFuaWZlc3RqZXhjbHVzaW9uc4GiZXN0YXJ0GTLIZmxlbmd0aBkeBAAAAj5qdW1iAAAAJ2p1bWRjMmNsABEAEIAAAKoAOJtxA2MycGEuY2xhaW0udjIAAAACD2Nib3KlY2FsZ2ZzaGEyNTZpc2lnbmF0dXJleE1zZWxmI2p1bWJmPS9jMnBhL3VybjpjMnBhOmI0MTg5NTliLThkN2ItNDcxYi05YTNiLWM0MzJlYjM5NzM0Ny9jMnBhLnNpZ25hdHVyZWppbnN0YW5jZUlEeCx4bXA6aWlkOmI0M2VhYzQ5LTc3NTYtNDEwMS1hNTY2LTY1MDkwYTY1MDk0MXJjcmVhdGVkX2Fzc2VydGlvbnODomN1cmx4LXNlbGYjanVtYmY9YzJwYS5hc3NlcnRpb25zL2MycGEuaW5ncmVkaWVudC52M2RoYXNoWCCFRxv5Ghg0djPHoX30CJC8g7OuOn75PsRawrK5HggwjaJjdXJseCpzZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmFjdGlvbnMudjJkaGFzaFggSg/yiV6bTEsKTfsjml/ZAyey18ukOTdhKHiyX6kcOT+iY3VybHgpc2VsZiNqdW1iZj1jMnBhLmFzc2VydGlvbnMvYzJwYS5oYXNoLmRhdGFkaGFzaFgg7k5Pqhwo5/knoPFpJAXf9ivpoDvTz5PDku1bz14nlx90Y2xhaW1fZ2VuZXJhdG9yX2luZm+jZG5hbWVvQW50aHJvcGljIEZpbGVzZ3ZlcnNpb25lMS4wLjBrc3BlY1ZlcnNpb25lMi40LjAAABA4anVtYgAAAChqdW1kYzJjcwARABCAAACqADibcQNjMnBhLnNpZ25hdHVyZQAAABAIY2JvctKEWQISogEmGCFZAgowggIGMIIBjaADAgECAhRA5aAK7sI50L64g/oGQgU9Z1UTADAKBggqhkjOPQQDAzBJMRcwFQYDVQQKEw5BbnRocm9waWMsIFBCQzEuMCwGA1UEAxMlQW50aHJvcGljIENvbnRlbnQgQ3JlZGVudGlhbHMgUm9vdCBDQTAeFw0yNjA4MDcxODQzNTZaFw0yODA4MDYxOTQzNTZaMEQxFzAVBgNVBAoTDkFudGhyb3BpYywgUEJDMSkwJwYDVQQDEyBBbnRocm9waWMgQ2xhdWRlIENvbnRlbnQgU2lnbmluZzBZMBMGByqGSM49AgEGCCqGSM49AwEHA0IABJh6CmvLUBgFFNU0vUKlOVtE6djd17L5SuwX0LemFisBM3dkd/3cyjxFA3Qo5S46fX0/ihY0VZ7mfb9KF703t5OjWDBWMA4GA1UdDwEB/wQEAwIHgDAVBgNVHSUEDjAMBgorBgEEAYPoXgIBMAwGA1UdEwEB/wQCMAAwHwYDVR0jBBgwFoAUzlHiBIFOZFsj+OPEz5o+nMHXXMIwCgYIKoZIzj0EAwMDZwAwZAIwMXMdFJ4BetLLVY7ORuE9noqbbAZOZn/aArXyTwFAZfKrPzxF2vPoJNf1+UCdg1XGAjBwX1zd9WGqYkqmL5SFqw1QySjr1zJfpJM9+1rdDwSPLMOPOjKuiXjoU/pUUeG9RwmhY3BhZFkNngAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPZYQCbLw3JsMz0KsC19Tq66uVg7tPwgoZyQxCH54SLhJnAH4FptRB3GipmyZhey0IykKzBDFVx6mian3VfA5vOKMq8=</c2pa:manifest></metadata></svg>

@@ -14,7 +14,7 @@
 <p align="center">
   <a href="https://www.linkedin.com/in/manishamanandhar/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
   <a href="mailto:manishamanandhar0@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
-  <a href="https://github.com/manisha-mdr/manisha-mdr/blob/main/Manisha_Manandhar_CV.pdf"><img src="https://img.shields.io/badge/View%20CV-7C3AED?style=for-the-badge&logo=readdotcv&logoColor=white" alt="CV"/></a>
+  <a href="https://github.com/manisha-mdr/manisha-mdr/blob/main/Full Stack Engineer resume.pdf"><img src="https://img.shields.io/badge/View%20CV-7C3AED?style=for-the-badge&logo=readdotcv&logoColor=white" alt="CV"/></a>
   <img src="https://komarev.com/ghpvc/?username=manisha-mdr&style=for-the-badge&color=blueviolet&label=Profile+Views" alt="Profile views"/>
 </p>
 
